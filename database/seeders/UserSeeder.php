@@ -14,11 +14,6 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        Role::insert([
-            ['name' => 'admin'],
-            ['name' => 'user'],
-        ]);
-
         User::factory()->createMany([
             [
                 'name' => 'Test User',
